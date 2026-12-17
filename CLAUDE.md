@@ -128,6 +128,21 @@ En SEM44 la página 5 decía que Atlántica Seguros estaba bajo el mínimo legal
 solvencia, y ASSANCH decidió retirarla entera. El resumen del índice tampoco
 lo menciona: también es texto publicado.
 
+En SEM51 la página de República Dominicana mostraba aliadas que perdieron
+cuota de mercado en el año (Reservas −1.6 puntos, Sura, Humano), y ASSANCH
+decidió **publicarla**: las cuotas de mercado son dato público y no se tratan
+como desfavorables. Lo que sigue requiriendo consulta es solvencia, sanciones
+o pérdidas.
+
+## Versión resumida (desde SEM51)
+
+ASSANCH pidió el informe «más resumido». Se publica solo la portada, el
+resumen ejecutivo y las secciones principales (Global, Latinoamérica y el
+Caribe, República Dominicana). Se excluyen al convertir los anexos, el
+diccionario, el pronóstico y las fuentes, además de lo confidencial de
+arriba. El preámbulo del portal sigue la regla de `lib/contenido/informes.js`:
+dos párrafos como máximo, en lenguaje llano.
+
 ## Otras reglas ya asentadas
 
 - **Los PDF de los informes no se publican.** Solo imágenes de sus páginas. Eso
